@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Account Summary | ShopMate</title>
+
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/account-summary.css">
+</head>
+
+<body>
+
+    <!-- Top Navbar -->
+    <header class="top-navbar">
+
+        <a href="dashboard.html" class="brand">
+            <span class="brand-logo">S</span>
+
+            <span class="brand-text">
+                ShopMate
+                <small>LOCAL BUSINESS SUPPORT</small>
+            </span>
+        </a>
+
+        <nav class="top-navigation">
+            <a href="dashboard.html">Home</a>
+            <a href="my-business.html">My Business</a>
+            <a href="products.html">Products</a>
+            <a href="orders.html">Orders</a>
+        </nav>
+
+        <div class="navbar-actions">
+            <a href="notifications.html" class="notification-button"
+               aria-label="Notifications">♧</a>
+
+            <a href="settings.html" class="account-button">
+                <span class="navbar-avatar" id="navbarAvatar">U</span>
+                <span class="account-button-text">My Account</span>
+                <span class="dropdown-arrow">⌄</span>
+            </a>
+        </div>
+
+    </header>
+
+    <!-- Mobile Navigation -->
+    <nav class="mobile-navigation">
+        <a href="dashboard.html">Home</a>
+        <a href="my-business.html">Business</a>
+        <a href="products.html">Products</a>
+        <a href="orders.html">Orders</a>
+        <a href="account-summary.html" class="mobile-active">Account</a>
+    </nav>
+
+    <!-- Main Page -->
+    <main class="page-container">
+
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+            <a href="dashboard.html">Home</a>
+            <span>/</span>
+            <span>My Account</span>
+            <span>/</span>
+            <strong>Account Summary</strong>
+        </div>
+
+        <!-- Heading -->
+        <section class="page-heading">
+            <div>
+                <span class="section-label">ACCOUNT CENTER</span>
+
+                <h1>Account Summary</h1>
+
+                <p>
+                    Welcome back! Manage your profile and view your
+                    ShopMate activity in one place.
+                </p>
+            </div>
+
+            <button type="button" class="refresh-button" id="refreshButton">
+                <span class="refresh-icon">↻</span>
+                Refresh
+            </button>
+        </section>
+
+        <!-- Profile Card -->
+        <section class="profile-card">
+
+            <div class="profile-left">
+                <div class="profile-avatar" id="profileAvatar">U</div>
+
+                <div class="profile-details">
+                    <span class="profile-caption">YOUR ACCOUNT</span>
+
+                    <h2 id="profileName">Welcome, User!</h2>
+
+                    <p id="profileEmail">
+                        Add your email address in Settings
+                    </p>
+
+                    <div class="profile-badges">
+                        <span class="badge badge-account">Personal Account</span>
+                        <span class="badge badge-demo">Demo Profile</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-id">
+                <span>ACCOUNT ID</span>
+                <strong>SM-000001</strong>
+                <small>Sample account ID</small>
+            </div>
+
+        </section>
+
+        <!-- Account Statistics -->
+        <section class="statistics-grid">
+
+            <article class="stat-card">
+                <div class="stat-heading">
+                    <span>Businesses</span>
+                    <span class="stat-icon icon-business">▦</span>
+                </div>
+
+                <h2 id="businessCount">24</h2>
+
+                <p>Registered businesses</p>
+
+                <span class="stat-note">Sample data</span>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-heading">
+                    <span>Products</span>
+                    <span class="stat-icon icon-products">□</span>
+                </div>
+
+                <h2 id="productCount">86</h2>
+
+                <p>Listed products</p>
+
+                <span class="stat-note">Sample data</span>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-heading">
+                    <span>Orders</span>
+                    <span class="stat-icon icon-orders">▣</span>
+                </div>
+
+                <h2 id="orderCount">12</h2>
+
+                <p>Total orders</p>
+
+                <span class="stat-note">Sample data</span>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-heading">
+                    <span>Account Status</span>
+                    <span class="stat-icon icon-status">✓</span>
+                </div>
+
+                <h2 class="account-status">Demo</h2>
+
+                <p>Account verification</p>
+
+                <span class="stat-note">Not server verified</span>
+            </article>
+
+        </section>
+
+        <!-- Personal Information and Account Details -->
+        <section class="content-grid">
+
+            <!-- Personal Information -->
+            <article class="content-card">
+
+                <div class="card-heading">
+                    <div>
+                        <h2>Personal Information</h2>
+                        <p>Your basic account details</p>
+                    </div>
+
+                    <span class="heading-icon">♙</span>
+                </div>
+
+                <div class="detail-list">
+
+                    <div class="detail-row">
+                        <div class="detail-icon">♙</div>
+
+                        <div class="detail-content">
+                            <span>Full Name</span>
+                            <strong id="detailName">Not provided</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail-row">
+                        <div class="detail-icon">✉</div>
+
+                        <div class="detail-content">
+                            <span>Email Address</span>
+                            <strong id="detailEmail">Not provided</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail-row">
+                        <div class="detail-icon">☎</div>
+
+                        <div class="detail-content">
+                            <span>Mobile Number</span>
+                            <strong id="detailPhone">Not provided</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail-row">
+                        <div class="detail-icon">▤</div>
+
+                        <div class="detail-content">
+                            <span>Account Type</span>
+                            <strong>Customer / Business Owner</strong>
+                        </div>
+                    </div>
+
+                </div>
+
+                <a href="settings.html" class="card-link">
+                    Edit Account Details <span>→</span>
+                </a>
+
+            </article>
+
+            <!-- Account Overview -->
+            <article class="content-card">
+
+                <div class="card-heading">
+                    <div>
+                        <h2>Account Overview</h2>
+                        <p>Account status and information</p>
+                    </div>
+
+                    <span class="heading-icon">◷</span>
+                </div>
+
+                <div class="overview-list">
+
+                    <div class="overview-row">
+                        <span>Account ID</span>
+                        <strong>SM-000001</strong>
+                    </div>
+
+                    <div class="overview-row">
+                        <span>Member Since</span>
+                        <strong>Not available</strong>
+                    </div>
+
+                    <div class="overview-row">
+                        <span>Verification</span>
+                        <strong class="status-pending">Pending</strong>
+                    </div>
+
+                    <div class="overview-row">
+                        <span>Database Connection</span>
+                        <strong class="status-pending">Not connected</strong>
+                    </div>
+
+                </div>
+
+                <div class="information-notice">
+                    <span>i</span>
+
+                    <p>
+                        Your account currently displays sample information.
+                        Real details will appear after backend integration.
+                    </p>
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- Activity Summary -->
+        <section class="content-card activity-card">
+
+            <div class="card-heading">
+                <div>
+                    <h2>Activity Summary</h2>
+                    <p>A quick overview of your account activity</p>
+                </div>
+
+                <span class="sample-label">SAMPLE DATA</span>
+            </div>
+
+            <div class="table-container">
+                <table class="activity-table">
+
+                    <thead>
+                        <tr>
+                            <th>Activity</th>
+                            <th>Total Count</th>
+                            <th>Status</th>
+                            <th>Data Source</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Businesses</td>
+                            <td id="tableBusinessCount">24</td>
+                            <td>
+                                <span class="table-badge badge-available">
+                                    Available
+                                </span>
+                            </td>
+                            <td>Sample data</td>
+                        </tr>
+
+                        <tr>
+                            <td>Products</td>
+                            <td id="tableProductCount">86</td>
+                            <td>
+                                <span class="table-badge badge-available">
+                                    Available
+                                </span>
+                            </td>
+                            <td>Sample data</td>
+                        </tr>
+
+                        <tr>
+                            <td>Orders</td>
+                            <td id="tableOrderCount">12</td>
+                            <td>
+                                <span class="table-badge badge-pending">
+                                    Demo only
+                                </span>
+                            </td>
+                            <td>Sample data</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+            </div>
+
+        </section>
+
+        <!-- Quick Actions -->
+        <section class="quick-section">
+
+            <div class="quick-heading">
+                <h2>Quick Actions</h2>
+                <p>Jump directly to the section you need.</p>
+            </div>
+
+            <div class="quick-grid">
+
+                <a href="my-business.html" class="quick-card">
+                    <span class="quick-icon business-quick">▦</span>
+
+                    <span class="quick-text">
+                        <strong>My Business</strong>
+                        <small>Manage your business</small>
+                    </span>
+
+                    <span class="quick-arrow">→</span>
+                </a>
+
+                <a href="products.html" class="quick-card">
+                    <span class="quick-icon products-quick">□</span>
+
+                    <span class="quick-text">
+                        <strong>Products</strong>
+                        <small>View your products</small>
+                    </span>
+
+                    <span class="quick-arrow">→</span>
+                </a>
+
+                <a href="orders.html" class="quick-card">
+                    <span class="quick-icon orders-quick">▣</span>
+
+                    <span class="quick-text">
+                        <strong>Orders</strong>
+                        <small>Check order activity</small>
+                    </span>
+
+                    <span class="quick-arrow">→</span>
+                </a>
+
+                <a href="settings.html" class="quick-card">
+                    <span class="quick-icon settings-quick">⚙</span>
+
+                    <span class="quick-text">
+                        <strong>Settings</strong>
+                        <small>Update your preferences</small>
+                    </span>
+
+                    <span class="quick-arrow">→</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Footer Notice -->
+        <div class="footer-notice">
+            <span>🔒</span>
+
+            <p>
+                ShopMate account information is currently displayed using
+                sample data. Database integration is pending.
+            </p>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <a href="dashboard.html">ShopMate</a>
+        <span>Supporting local businesses</span>
+    </footer>
+
+    <script src="js/account-summary.js"></script>
+
+</body>
+</html>

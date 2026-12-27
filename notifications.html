@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications | ShopMate</title>
+    <link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/notifications.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="brandbar">
+
+        <div class="brand">
+            <span class="brand-logo">S</span>
+            <span>ShopMate</span>
+        </div>
+
+        <div class="user-chip">
+            <div class="avatar">S</div>
+            <div class="user-info">
+                <strong>Shivam</strong>
+                <span>Business Owner</span>
+            </div>
+        </div>
+
+    </header>
+
+    <!-- Top Navigation -->
+    <nav class="subbar">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="notifications.html" class="active">Notifications</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+    <!-- Main Content: No Sidebar -->
+    <div class="app-shell">
+
+        <main class="content">
+
+            <!-- Page Heading -->
+            <section class="page-heading">
+
+                <div>
+                    <p class="page-label">SHOPMATE / NOTIFICATIONS</p>
+                    <h1 class="page-title">Notifications</h1>
+                    <p class="page-description">
+                        Stay updated with your business activities and latest alerts.
+                    </p>
+                </div>
+
+                <div class="heading-actions">
+                    <button type="button" class="btn-outline">
+                        Mark All as Read
+                    </button>
+                </div>
+
+            </section>
+
+            <!-- Notification Summary -->
+            <section class="notification-summary">
+
+                <article class="summary-card">
+                    <div class="summary-icon">🔔</div>
+                    <div>
+                        <p>Total Notifications</p>
+                        <h2>12</h2>
+                        <span>All your recent updates</span>
+                    </div>
+                </article>
+
+                <article class="summary-card">
+                    <div class="summary-icon">✉️</div>
+                    <div>
+                        <p>Unread Notifications</p>
+                        <h2>04</h2>
+                        <span>Updates waiting for you</span>
+                    </div>
+                </article>
+
+                <article class="summary-card">
+                    <div class="summary-icon">🛒</div>
+                    <div>
+                        <p>New Orders</p>
+                        <h2>03</h2>
+                        <span>Recent customer orders</span>
+                    </div>
+                </article>
+
+                <article class="summary-card">
+                    <div class="summary-icon">🏪</div>
+                    <div>
+                        <p>Business Updates</p>
+                        <h2>05</h2>
+                        <span>Business activity alerts</span>
+                    </div>
+                </article>
+
+            </section>
+
+            <!-- Recent Notifications -->
+            <section class="panel notifications-panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>Recent Notifications</h2>
+                        <p>View your latest business updates and alerts.</p>
+                    </div>
+
+                    <span class="notification-count">12 Updates</span>
+                </div>
+
+                <!-- Search and Filter -->
+                <div class="notification-toolbar">
+
+                    <div class="notification-search">
+                        <span>🔍</span>
+                        <input
+                            type="search"
+                            placeholder="Search notifications..."
+                            aria-label="Search notifications">
+                    </div>
+
+                    <div class="notification-filter">
+                        <label for="notification-filter">Filter:</label>
+
+                        <select id="notification-filter">
+                            <option value="all">All Notifications</option>
+                            <option value="unread">Unread</option>
+                            <option value="orders">Orders</option>
+                            <option value="business">Business Updates</option>
+                            <option value="system">System Alerts</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <!-- Notification 1 -->
+                <article class="notification-item unread">
+
+                    <div class="notification-icon order-icon">🛒</div>
+
+                    <div class="notification-details">
+                        <div class="notification-title-row">
+                            <h3>New Order Received</h3>
+                            <span class="unread-badge">New</span>
+                        </div>
+
+                        <p>
+                            You have received a new order from a customer.
+                            Please review the order details.
+                        </p>
+
+                        <span class="notification-time">Today · 10:30 AM</span>
+                    </div>
+
+                    <div class="notification-status">
+                        <span class="status-dot"></span>
+                    </div>
+
+                </article>
+
+                <!-- Notification 2 -->
+                <article class="notification-item unread">
+
+                    <div class="notification-icon business-icon">🏪</div>
+
+                    <div class="notification-details">
+                        <div class="notification-title-row">
+                            <h3>Business Profile Updated</h3>
+                            <span class="unread-badge">New</span>
+                        </div>
+
+                        <p>
+                            Your business information has been updated successfully.
+                        </p>
+
+                        <span class="notification-time">Today · 09:15 AM</span>
+                    </div>
+
+                    <div class="notification-status">
+                        <span class="status-dot"></span>
+                    </div>
+
+                </article>
+
+                <!-- Notification 3 -->
+                <article class="notification-item unread">
+
+                    <div class="notification-icon customer-icon">👤</div>
+
+                    <div class="notification-details">
+                        <div class="notification-title-row">
+                            <h3>New Customer Enquiry</h3>
+                            <span class="unread-badge">New</span>
+                        </div>
+
+                        <p>
+                            A customer has shown interest in your products or services.
+                        </p>
+
+                        <span class="notification-time">Yesterday · 04:45 PM</span>
+                    </div>
+
+                    <div class="notification-status">
+                        <span class="status-dot"></span>
+                    </div>
+
+                </article>
+
+                <!-- Notification 4 -->
+                <article class="notification-item">
+
+                    <div class="notification-icon system-icon">✅</div>
+
+                    <div class="notification-details">
+                        <div class="notification-title-row">
+                            <h3>Account Verification Successful</h3>
+                        </div>
+
+                        <p>
+                            Your account verification process has been completed.
+                        </p>
+
+                        <span class="notification-time">Yesterday · 11:20 AM</span>
+                    </div>
+
+                </article>
+
+                <!-- Notification 5 -->
+                <article class="notification-item">
+
+                    <div class="notification-icon payment-icon">💳</div>
+
+                    <div class="notification-details">
+                        <div class="notification-title-row">
+                            <h3>Payment Update</h3>
+                        </div>
+
+                        <p>
+                            Check your latest payment and transaction information
+                            in your business dashboard.
+                        </p>
+
+                        <span class="notification-time">2 days ago · 02:10 PM</span>
+                    </div>
+
+                </article>
+
+                <!-- Notification 6 -->
+                <article class="notification-item">
+
+                    <div class="notification-icon system-icon">⚙️</div>
+
+                    <div class="notification-details">
+                        <div class="notification-title-row">
+                            <h3>System Update</h3>
+                        </div>
+
+                        <p>
+                            ShopMate has updated its system to improve your
+                            business management experience.
+                        </p>
+
+                        <span class="notification-time">3 days ago · 09:00 AM</span>
+                    </div>
+
+                </article>
+
+                <!-- Empty State -->
+                <div class="notifications-empty" hidden>
+                    <div class="empty-icon">🔔</div>
+                    <h3>No Notifications Found</h3>
+                    <p>You don't have any notifications to display.</p>
+                </div>
+
+            </section>
+
+            <!-- Notification Preferences -->
+            <section class="panel notification-preferences">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>Notification Preferences</h2>
+                        <p>
+                            Choose which types of notifications you want to receive.
+                        </p>
+                    </div>
+
+                    <span class="settings-icon">⚙️</span>
+                </div>
+
+                <!-- Order Notifications -->
+                <div class="preference-item">
+
+                    <div class="preference-icon">🛒</div>
+
+                    <div class="preference-details">
+                        <h3>Order Notifications</h3>
+                        <p>Receive updates about new orders and order status.</p>
+                    </div>
+
+                    <label class="toggle-switch">
+                        <input type="checkbox" checked>
+                        <span class="toggle-slider"></span>
+                    </label>
+
+                </div>
+
+                <!-- Business Updates -->
+                <div class="preference-item">
+
+                    <div class="preference-icon">🏪</div>
+
+                    <div class="preference-details">
+                        <h3>Business Updates</h3>
+                        <p>
+                            Receive updates about your business profile and activity.
+                        </p>
+                    </div>
+
+                    <label class="toggle-switch">
+                        <input type="checkbox" checked>
+                        <span class="toggle-slider"></span>
+                    </label>
+
+                </div>
+
+                <!-- Customer Enquiries -->
+                <div class="preference-item">
+
+                    <div class="preference-icon">👤</div>
+
+                    <div class="preference-details">
+                        <h3>Customer Enquiries</h3>
+                        <p>Receive alerts when customers contact your business.</p>
+                    </div>
+
+                    <label class="toggle-switch">
+                        <input type="checkbox" checked>
+                        <span class="toggle-slider"></span>
+                    </label>
+
+                </div>
+
+                <!-- System Notifications -->
+                <div class="preference-item">
+
+                    <div class="preference-icon">⚙️</div>
+
+                    <div class="preference-details">
+                        <h3>System Notifications</h3>
+                        <p>Receive important security and system announcements.</p>
+                    </div>
+
+                    <label class="toggle-switch">
+                        <input type="checkbox" checked>
+                        <span class="toggle-slider"></span>
+                    </label>
+
+                </div>
+
+                <div class="preference-actions">
+                    <button type="button" class="btn-primary">
+                        Save Preferences
+                    </button>
+                </div>
+
+            </section>
+
+            <!-- Footer -->
+            <footer class="page-footer">
+                <p>© 2026 ShopMate. All rights reserved.</p>
+                <p>Helping local businesses grow.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

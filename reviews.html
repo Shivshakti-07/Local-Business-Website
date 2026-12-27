@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic Page Settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reviews & Feedback | ShopMate</title>
+
+    <!-- Common CSS and Reviews Page CSS -->
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/reviews.css">
+</head>
+
+<body>
+
+    <!-- Minimal Header: Brand and Dashboard Only -->
+    <header class="reviews-header">
+
+        <a href="dashboard.html" class="brand">
+            <span class="brand-logo">S</span>
+
+            <span class="brand-name">
+                ShopMate
+                <small>Local Business Support App</small>
+            </span>
+        </a>
+
+        <!-- Only Navigation Button -->
+        <a href="dashboard.html" class="dashboard-button">
+            ← Dashboard
+        </a>
+
+    </header>
+
+    <!-- Main Reviews Content -->
+    <main class="reviews-container">
+
+        <!-- Page Introduction -->
+        <section class="reviews-hero">
+
+            <span class="section-label">YOUR VOICE MATTERS</span>
+
+            <h1>Reviews & Feedback</h1>
+
+            <p>
+                Share your experience, appreciate great service,
+                and help local businesses grow.
+            </p>
+
+            <div class="hero-rating">
+                <span class="hero-stars" aria-label="Five stars">★★★★★</span>
+                <span>Your feedback makes a difference.</span>
+            </div>
+
+        </section>
+
+        <!-- Review Form -->
+        <section class="review-card">
+
+            <div class="card-heading">
+                <div>
+                    <span class="section-label">SHARE YOUR EXPERIENCE</span>
+                    <h2>Write a Review</h2>
+                    <p>Tell us about your experience with a local business.</p>
+                </div>
+
+                <div class="heading-icon" aria-hidden="true">✎</div>
+            </div>
+
+            <form id="review-form">
+
+                <!-- Business Name -->
+                <div class="form-group">
+                    <label for="business">Business Name</label>
+
+                    <input
+                        type="text"
+                        id="business"
+                        name="business"
+                        placeholder="Enter business name"
+                        maxlength="100"
+                        required
+                    >
+                </div>
+
+                <!-- Customer Name -->
+                <div class="form-group">
+                    <label for="reviewer">Your Name <span>(Optional)</span></label>
+
+                    <input
+                        type="text"
+                        id="reviewer"
+                        name="reviewer"
+                        placeholder="Enter your name"
+                        maxlength="60"
+                    >
+                </div>
+
+                <!-- Star Rating -->
+                <fieldset class="rating-group">
+
+                    <legend>How would you rate your experience?</legend>
+
+                    <div class="star-rating" role="group" aria-label="Choose a rating">
+
+                        <input type="radio" id="star5" name="rating" value="5" required>
+                        <label for="star5" title="5 stars - Excellent">★</label>
+
+                        <input type="radio" id="star4" name="rating" value="4">
+                        <label for="star4" title="4 stars - Very good">★</label>
+
+                        <input type="radio" id="star3" name="rating" value="3">
+                        <label for="star3" title="3 stars - Good">★</label>
+
+                        <input type="radio" id="star2" name="rating" value="2">
+                        <label for="star2" title="2 stars - Fair">★</label>
+
+                        <input type="radio" id="star1" name="rating" value="1">
+                        <label for="star1" title="1 star - Poor">★</label>
+
+                    </div>
+
+                    <p class="rating-hint" id="rating-hint">
+                        Select your rating
+                    </p>
+
+                </fieldset>
+
+                <!-- Written Feedback -->
+                <div class="form-group">
+
+                    <div class="label-row">
+                        <label for="feedback">Your Review</label>
+                        <span id="character-count">0/500</span>
+                    </div>
+
+                    <textarea
+                        id="feedback"
+                        name="feedback"
+                        rows="5"
+                        maxlength="500"
+                        placeholder="What did you like? What could be improved?"
+                        required
+                    ></textarea>
+
+                </div>
+
+                <!-- Submission Button -->
+                <button type="submit" class="submit-button">
+                    Submit Review <span aria-hidden="true">→</span>
+                </button>
+
+                <!-- Form Status Message -->
+                <p
+                    id="form-message"
+                    class="form-message"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+
+            </form>
+
+        </section>
+
+        <!-- Recent Reviews -->
+        <section class="recent-reviews">
+
+            <div class="recent-heading">
+                <div>
+                    <span class="section-label">CUSTOMER EXPERIENCES</span>
+                    <h2>Recent Reviews</h2>
+                </div>
+
+                <span class="sample-badge">Preview</span>
+            </div>
+
+            <!-- Example Review Card -->
+            <article class="review-item">
+
+                <div class="review-avatar" aria-hidden="true">C</div>
+
+                <div class="review-content">
+
+                    <div class="review-topline">
+                        <div>
+                            <h3>Sample Customer</h3>
+                            <p class="review-business">Local Business</p>
+                        </div>
+
+                        <span class="review-stars" aria-label="5 out of 5 stars">
+                            ★★★★★
+                        </span>
+                    </div>
+
+                    <p class="review-text">
+                        Helpful service and friendly staff.
+                        A pleasant experience overall.
+                    </p>
+
+                    <span class="review-date">Sample review</span>
+
+                </div>
+
+            </article>
+
+            <!-- Empty State for Future Reviews -->
+            <div id="empty-reviews" class="empty-reviews" hidden>
+                <span aria-hidden="true">✎</span>
+                <h3>No additional reviews yet</h3>
+                <p>New reviews will appear here when saved by the application.</p>
+            </div>
+
+        </section>
+
+        <!-- Small Footer Message -->
+        <footer class="reviews-footer">
+            <p>© <span id="current-year"></span> ShopMate · Supporting local businesses</p>
+        </footer>
+
+    </main>
+
+    <!-- Reviews Page JavaScript -->
+    <script src="js/reviews.js"></script>
+
+</body>
+</html>

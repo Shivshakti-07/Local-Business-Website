@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register | ShopMate</title>
+
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body>
+
+    <header class="brandbar">
+
+        <a class="brand" href="index.html">
+            ShopMate
+            <small>Local Business Support App</small>
+        </a>
+
+        <div class="user-chip">Create your account</div>
+
+    </header>
+
+
+    <main class="auth-page">
+
+        <section class="auth-card">
+
+            <h1>Create Account</h1>
+
+            <form id="registerForm">
+
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+
+                    <input
+                        id="fullName"
+                        name="fullName"
+                        type="text"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+
+                    <input
+                        id="email"
+                        name="email"
+                        type="email"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="mobile">Mobile Number</label>
+
+                    <input
+                        id="mobile"
+                        name="mobile"
+                        type="tel"
+                        inputmode="numeric"
+                        maxlength="10"
+                        placeholder="Enter 10-digit mobile number"
+                        autocomplete="tel">
+                </div>
+
+
+                <!-- ACCOUNT TYPE -->
+                <div class="form-group">
+
+                    <label for="role">Select Account Type</label>
+
+                    <select id="role" name="role" required>
+
+                        <option value="">Choose Account Type</option>
+
+                        <option value="CUSTOMER">
+                            Customer
+                        </option>
+
+                        <option value="BUSINESS_OWNER">
+                            Business Owner
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+                    <label for="otp">Mobile OTP</label>
+
+                    <input
+                        id="otp"
+                        name="otp"
+                        type="text"
+                        inputmode="numeric"
+                        maxlength="6"
+                        placeholder="Enter OTP after requesting it">
+                </div>
+
+
+                <div class="form-group">
+                    <label for="password">Create Password</label>
+
+                    <input
+                        id="password"
+                        name="password"
+                        type="password"
+                        placeholder="Create a strong password"
+                        autocomplete="new-password"
+                        required>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+
+                    <input
+                        id="confirmPassword"
+                        name="confirmPassword"
+                        type="password"
+                        placeholder="Re-enter password"
+                        autocomplete="new-password"
+                        required>
+                </div>
+
+
+                <div class="notice">
+
+                    Demo interface only: no OTP is sent and Aadhaar is
+                    not verified by this form. These features require
+                    authorized backend services.
+
+                </div>
+
+
+                <button class="submit" type="submit">
+                    Create Account
+                </button>
+
+            </form>
+
+
+            <p class="switch-text">
+                Already registered?
+                <a href="index.html">Login here</a>
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer class="auth-footer">
+        ShopMate · Local Business Support App
+    </footer>
+
+
+    <script src="js/register.js"></script>
+
+</body>
+</html>

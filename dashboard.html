@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | ShopMate</title>
+
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    
+</head>
+
+<body>
+
+    <header class="brandbar">
+
+        <a class="brand" href="home.html">
+            ShopMate
+            <small>Local Business Support App</small>
+        </a>
+
+        <div class="user-chip">
+            <span id="welcomeUser">Welcome, User</span>
+            <span class="avatar" id="userAvatar">U</span>
+        </div>
+
+    </header>
+
+    <div class="subbar">
+        ShopMate Account Portal
+    </div>
+
+    <div class="app-shell">
+
+        <aside class="sidebar" aria-label="Main navigation">
+
+            <a href="home.html">Home</a>
+            <a href="account-summary.html">Account Summary</a>
+            <a href="my-business.html">My Business</a>
+            <a href="products.html">Manage Products</a>
+            <a href="orders.html">Orders</a>
+            <a href="reviews.html">Reviews &amp; Feedback</a>
+            <a href="notifications.html">Notifications</a>
+            <a href="support.html">Help &amp; Support</a>
+            <a href="settings.html">Settings</a>
+            <a href="#" id="logoutBtn">Logout</a>
+
+        </aside>
+
+        <main class="content">
+
+            <h1 class="page-title">Dashboard</h1>
+
+            <!-- Welcome Panel -->
+
+            <section class="panel">
+
+                <div class="panel-body">
+
+                    <h2 id="dashboardWelcome">
+                        Welcome to ShopMate
+                    </h2>
+
+                    <p class="muted">
+                        Manage your local businesses, products,
+                        orders and customer activities from one place.
+                    </p>
+
+                    <p>
+                        Your ShopMate business overview is available here.
+                    </p>
+
+                    <a href="home.html" class="button">
+                        Visit Home Page
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- Dashboard Statistics -->
+
+            <section class="stats-grid">
+
+                <div class="stat-card">
+
+                    <div class="label">Listed Businesses</div>
+
+                    <div class="number" id="totalBusinesses">0</div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="label">Products</div>
+
+                    <div class="number" id="totalProducts">0</div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="label">Orders</div>
+
+                    <div class="number" id="totalOrders">0</div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="label">Reviews</div>
+
+                    <div class="number" id="totalReviews">--</div>
+
+                </div>
+
+            </section>
+
+
+            <!-- REVENUE ANALYTICS -->
+
+            <section class="revenue-section">
+
+                <div class="section-heading">
+
+                    <div>
+                        <h2>Revenue Analytics</h2>
+
+                        <p class="muted">
+                            Track your business revenue and performance.
+                        </p>
+                    </div>
+
+                    <button class="button" id="refreshRevenueBtn">
+                        Refresh Analytics
+                    </button>
+
+                </div>
+
+
+                <!-- Revenue Statistics -->
+
+                <div class="revenue-grid">
+
+                    <div class="revenue-card">
+
+                        <div class="revenue-icon">₹</div>
+
+                        <div class="label">Total Revenue</div>
+
+                        <div class="revenue-number" id="totalRevenue">
+                            ₹0.00
+                        </div>
+
+                        <p class="muted">From delivered orders</p>
+
+                    </div>
+
+
+                    <div class="revenue-card">
+
+                        <div class="revenue-icon">📈</div>
+
+                        <div class="label">Monthly Revenue</div>
+
+                        <div class="revenue-number" id="monthlyRevenue">
+                            ₹0.00
+                        </div>
+
+                        <p class="muted">Current month</p>
+
+                    </div>
+
+
+                    <div class="revenue-card">
+
+                        <div class="revenue-icon">📦</div>
+
+                        <div class="label">Delivered Orders</div>
+
+                        <div class="revenue-number" id="deliveredOrders">
+                            0
+                        </div>
+
+                        <p class="muted">Successfully delivered</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Revenue Charts -->
+
+                <div class="revenue-charts">
+
+                    <div class="panel chart-panel">
+
+                        <div class="panel-title">
+                            Monthly Revenue
+                        </div>
+
+                        <div class="panel-body">
+
+                            <canvas id="monthlyRevenueChart"></canvas>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="panel chart-panel">
+
+                        <div class="panel-title">
+                            Business-wise Revenue
+                        </div>
+
+                        <div class="panel-body">
+
+                            <canvas id="businessRevenueChart"></canvas>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <p class="analytics-status muted" id="analyticsStatus">
+                    Loading revenue analytics...
+                </p>
+
+            </section>
+
+
+            <!-- Quick Actions and Recent Activity -->
+
+            <section class="grid-2">
+
+                <div class="panel">
+
+                    <div class="panel-title">
+                        Quick Actions
+                    </div>
+
+                    <div class="panel-body">
+
+                        <div class="row-actions">
+
+                            <a class="button" href="my-business.html">
+                                Add Business
+                            </a>
+
+                            <a class="button" href="products.html">
+                                Manage Products
+                            </a>
+
+                            <a class="button secondary" href="orders.html">
+                                Manage Orders
+                            </a>
+
+                            <a class="button secondary" href="reviews.html">
+                                View Reviews
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="panel">
+
+                    <div class="panel-title">
+                        Recent Activity
+                    </div>
+
+                    <div class="panel-body" id="recentActivity">
+
+                        <p class="muted">
+                            Loading recent activity...
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <footer class="page-footer">
+        ShopMate &middot; Supporting local businesses
+    </footer>
+
+
+   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="js/auth-guard.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

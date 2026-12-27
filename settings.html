@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic page settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Settings | ShopMate</title>
+
+    <!-- Common website styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Settings page styles -->
+    <link rel="stylesheet" href="css/settings.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="settings-header">
+
+        <!-- ShopMate brand -->
+        <a href="dashboard.html" class="brand">
+            <span class="brand-name">ShopMate</span>
+            <small>Local Business Support App</small>
+        </a>
+
+        <!-- Dashboard button: only navigation button -->
+        <a href="dashboard.html" class="dashboard-btn">
+            ← Dashboard
+        </a>
+
+    </header>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="settings-container">
+
+        <!-- Page heading -->
+        <section class="settings-heading">
+            <span class="heading-label">ACCOUNT MANAGEMENT</span>
+
+            <h1>Settings</h1>
+
+            <p>
+                Manage your profile, account preferences and security
+                from one place.
+            </p>
+        </section>
+
+
+        <!-- ================= PROFILE SETTINGS ================= -->
+        <section class="settings-card">
+
+            <div class="card-heading">
+                <div>
+                    <h2>Profile Information</h2>
+                    <p>Update your personal information.</p>
+                </div>
+
+                <div class="section-icon" aria-hidden="true">👤</div>
+            </div>
+
+            <form id="profileForm">
+
+                <!-- Full name and email -->
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <!-- Mobile number and account type -->
+                    <div class="form-group">
+                        <label for="mobile">Mobile Number</label>
+
+                        <input
+                            type="tel"
+                            id="mobile"
+                            name="mobile"
+                            placeholder="Enter your mobile number"
+                            autocomplete="tel"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="role">Account Type</label>
+
+                        <select id="role" name="role">
+                            <option value="customer">Customer</option>
+                            <option value="business-owner">Business Owner</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <!-- Save profile changes -->
+                <div class="form-actions">
+                    <button type="submit" class="primary-btn">
+                        Save Changes
+                    </button>
+
+                    <button type="reset" class="secondary-btn">
+                        Reset
+                    </button>
+                </div>
+
+                <!-- Form status message -->
+                <p id="profileMessage" class="form-message" role="status"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- ================= APPEARANCE SETTINGS ================= -->
+        <section class="settings-card">
+
+            <div class="card-heading">
+                <div>
+                    <h2>Appearance</h2>
+                    <p>Choose how ShopMate looks on your device.</p>
+                </div>
+
+                <div class="section-icon" aria-hidden="true">🎨</div>
+            </div>
+
+            <div class="setting-row">
+
+                <div class="setting-description">
+                    <h3>Compact Layout</h3>
+                    <p>Reduce spacing between elements for a compact view.</p>
+                </div>
+
+                <label class="toggle-switch">
+                    <input type="checkbox" id="compactLayout">
+                    <span class="toggle-slider"></span>
+                    <span class="visually-hidden">Enable compact layout</span>
+                </label>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= NOTIFICATION SETTINGS ================= -->
+        <section class="settings-card">
+
+            <div class="card-heading">
+                <div>
+                    <h2>Notifications</h2>
+                    <p>Choose which updates you want to see.</p>
+                </div>
+
+                <div class="section-icon" aria-hidden="true">🔔</div>
+            </div>
+
+            <div class="setting-row">
+
+                <div class="setting-description">
+                    <h3>Order Updates</h3>
+                    <p>Receive updates about your orders.</p>
+                </div>
+
+                <label class="toggle-switch">
+                    <input type="checkbox" id="orderNotifications" checked>
+                    <span class="toggle-slider"></span>
+                    <span class="visually-hidden">Enable order notifications</span>
+                </label>
+
+            </div>
+
+            <div class="setting-row">
+
+                <div class="setting-description">
+                    <h3>Product Updates</h3>
+                    <p>Get information about products and availability.</p>
+                </div>
+
+                <label class="toggle-switch">
+                    <input type="checkbox" id="productNotifications" checked>
+                    <span class="toggle-slider"></span>
+                    <span class="visually-hidden">Enable product notifications</span>
+                </label>
+
+            </div>
+
+            <div class="setting-row">
+
+                <div class="setting-description">
+                    <h3>Promotional Messages</h3>
+                    <p>Receive offers and announcements from ShopMate.</p>
+                </div>
+
+                <label class="toggle-switch">
+                    <input type="checkbox" id="promotionalNotifications">
+                    <span class="toggle-slider"></span>
+                    <span class="visually-hidden">Enable promotional notifications</span>
+                </label>
+
+            </div>
+
+            <button type="button" id="savePreferences" class="primary-btn">
+                Save Preferences
+            </button>
+
+            <p id="preferencesMessage" class="form-message" role="status"></p>
+
+        </section>
+
+
+        <!-- ================= SECURITY SETTINGS ================= -->
+        <section class="settings-card">
+
+            <div class="card-heading">
+                <div>
+                    <h2>Security</h2>
+                    <p>Manage your account security.</p>
+                </div>
+
+                <div class="section-icon" aria-hidden="true">🔐</div>
+            </div>
+
+            <div class="security-info">
+                <div>
+                    <h3>Password</h3>
+                    <p>For your security, change your password periodically.</p>
+                </div>
+
+                <span class="security-badge">Account Security</span>
+            </div>
+
+            <p class="security-note">
+                Password changes require a secure backend authentication
+                service. This option is not connected yet.
+            </p>
+
+        </section>
+
+
+        <!-- ================= DANGER ZONE ================= -->
+        <section class="settings-card danger-card">
+
+            <div class="card-heading">
+                <div>
+                    <h2>Account Actions</h2>
+                    <p>Manage your local settings data.</p>
+                </div>
+
+                <div class="section-icon" aria-hidden="true">⚙️</div>
+            </div>
+
+            <div class="setting-row">
+                <div class="setting-description">
+                    <h3>Reset Preferences</h3>
+                    <p>Restore notification and appearance preferences to defaults.</p>
+                </div>
+
+                <button type="button" id="resetPreferences" class="danger-btn">
+                    Reset Preferences
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="settings-footer">
+        <p>
+            © <span id="currentYear"></span> ShopMate.
+            Supporting local businesses.
+        </p>
+    </footer>
+
+
+    <!-- Settings page JavaScript -->
+    <script src="js/settings.js"></script>
+
+</body>
+</html>

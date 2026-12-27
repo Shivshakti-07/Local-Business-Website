@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Dashboard | ShopMate</title>
+
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/customer-dashboard.css">
+</head>
+
+<body data-required-role="CUSTOMER">
+
+    <!-- HEADER -->
+    <header class="customer-header">
+
+        <div class="logo">
+            <h2>ShopMate</h2>
+            <p>Local Business Support App</p>
+        </div>
+
+        <div class="profile-section">
+
+            <a href="notification.html">Notifications</a>
+
+            <span id="customerName">Welcome, Customer</span>
+
+            <button id="logoutBtn">Logout</button>
+
+        </div>
+
+    </header>
+
+
+    <div class="customer-container">
+
+        <!-- SIDEBAR -->
+        <aside class="customer-sidebar">
+
+            <h3>Customer Menu</h3>
+
+            <ul>
+
+                <li><a href="home.html">Home</a></li>
+
+                <li><a href="#search-business">Find Businesses</a></li>
+
+                <li><a href="#categories">Categories</a></li>
+
+                <li><a href="#business-details">Business Details</a></li>
+
+                <li><a href="#my-orders">My Orders</a></li>
+
+                <li><a href="reviews.html">My Reviews</a></li>
+
+                <li><a href="notifications.html">Notifications</a></li>
+
+                <li><a href="#profile">My Profile</a></li>
+
+            </ul>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="customer-main">
+
+            <!-- HOME -->
+            <section id="home" class="welcome-section">
+
+                <h1 id="welcomeCustomer">
+                    Welcome to ShopMate!
+                </h1>
+
+                <p>
+                    Discover trusted local businesses and
+                    support businesses in your community.
+                </p>
+
+            </section>
+
+
+            <!-- SEARCH BUSINESSES -->
+            <section id="search-business" class="search-section">
+
+                <h2>Find Local Businesses</h2>
+
+                <p>
+                    Search for local shops, businesses and services.
+                </p>
+
+                <div class="search-box">
+
+                    <input
+                        type="text"
+                        id="businessSearch"
+                        placeholder="Search business or service..."
+                    >
+
+                    <input
+                        type="text"
+                        id="searchLocation"
+                        placeholder="Enter location..."
+                    >
+
+                    <button id="searchBtn">
+                        Search
+                    </button>
+
+                </div>
+
+                <div id="businessResults">
+
+                    <p>
+                        Search for businesses to see results.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- CATEGORIES -->
+            <section id="categories" class="categories-section">
+
+                <h2>Business Categories</h2>
+
+                <div class="category-grid">
+
+                    <button class="category-card" data-category="Restaurants">
+                        🍽️
+                        <p>Restaurants</p>
+                    </button>
+
+                    <button class="category-card" data-category="Repair Services">
+                        🔧
+                        <p>Repair Services</p>
+                    </button>
+
+                    <button class="category-card" data-category="Salon & Beauty">
+                        💇
+                        <p>Salon & Beauty</p>
+                    </button>
+
+                    <button class="category-card" data-category="Healthcare">
+                        🏥
+                        <p>Healthcare</p>
+                    </button>
+
+                    <button class="category-card" data-category="Education">
+                        📚
+                        <p>Education</p>
+                    </button>
+
+                    <button class="category-card" data-category="Shopping">
+                        🛒
+                        <p>Shopping</p>
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- BUSINESS DETAILS -->
+            <section id="business-details">
+
+                <h2>Business Details</h2>
+
+                <div id="businessDetails">
+
+                    <p>Select a business to view its details.</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- ORDERS -->
+            <section id="my-orders">
+
+                <h2>My Orders</h2>
+
+                <div id="orderList">
+
+                    <p>No orders available.</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- PROFILE -->
+            <section id="profile">
+
+                <h2>My Profile</h2>
+
+                <p>
+                    Name:
+                    <span id="profileName">Customer</span>
+                </p>
+
+                <p>
+                    Email:
+                    <span id="profileEmail">Not available</span>
+                </p>
+
+                <p>
+                    Account Type:
+                    <span>CUSTOMER</span>
+                </p>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/auth-guard.js"></script>
+
+    <script src="js/customer-dashboard.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Business | ShopMate</title>
+
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <header class="brandbar">
+
+        <a class="brand" href="dashboard.html">
+            ShopMate
+            <small>Local Business Support App</small>
+        </a>
+
+        <div class="user-chip">
+            <span id="welcomeUser">Welcome, User</span>
+            <span class="avatar">U</span>
+        </div>
+
+    </header>
+
+    <div class="subbar">
+        ShopMate Account Portal
+    </div>
+
+    <div class="app-shell">
+
+        <aside class="sidebar" aria-label="Main navigation">
+
+            <a href="home.html">Home</a>
+            <a href="account-summary.html">Account Summary</a>
+            <a href="my-business.html" class="active">My Business</a>
+            <a href="products.html">Manage Products</a>
+            <a href="orders.html">Orders</a>
+            <a href="reviews.html">Reviews &amp; Feedback</a>
+            <a href="notifications.html">Notifications</a>
+            <a href="support.html">Help &amp; Support</a>
+            <a href="settings.html">Settings</a>
+            <a href="index.html" id="logoutBtn">Logout</a>
+
+        </aside>
+
+        <main class="content">
+
+            <h1 class="page-title">My Business</h1>
+
+            <section class="panel">
+
+                <div class="panel-title" id="formTitle">
+                    Business Information
+                </div>
+
+                <div class="panel-body">
+
+                    <form class="app-form" id="businessForm">
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="businessName">
+                                    Business Name
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="businessName"
+                                    placeholder="Enter business name"
+                                    required
+                                >
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="category">
+                                    Business Category
+                                </label>
+
+                                <select id="category" required>
+
+                                    <option value="">Choose category</option>
+                                    <option value="Grocery">Grocery</option>
+                                    <option value="Clothing">Clothing</option>
+                                    <option value="Electronics">Electronics</option>
+                                    <option value="Food">Food & Restaurant</option>
+                                    <option value="Services">Services</option>
+                                    <option value="Education">Education</option>
+                                    <option value="Other">Other</option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="description">
+                                Business Description
+                            </label>
+
+                            <textarea
+                                id="description"
+                                rows="3"
+                                placeholder="Describe your business"
+                            ></textarea>
+
+                        </div>
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="phone">
+                                    Contact Number
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    placeholder="Business phone"
+                                >
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="email">
+                                    Business Email
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    placeholder="Business email"
+                                >
+
+                            </div>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="address">
+                                Full Address
+                            </label>
+
+                            <textarea
+                                id="address"
+                                rows="2"
+                                placeholder="Shop address and locality"
+                            ></textarea>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="city">
+                                City
+                            </label>
+
+                            <input
+                                type="text"
+                                id="city"
+                                placeholder="Enter city"
+                                required
+                            >
+
+                        </div>
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="openingTime">
+                                    Opening Time
+                                </label>
+
+                                <input
+                                    type="time"
+                                    id="openingTime"
+                                    required
+                                >
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="closingTime">
+                                    Closing Time
+                                </label>
+
+                                <input
+                                    type="time"
+                                    id="closingTime"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+                        <button type="submit" id="saveBtn">
+                            Save Business Details
+                        </button>
+
+                        <button
+                            type="button"
+                            id="cancelEditBtn"
+                            style="display:none;"
+                        >
+                            Cancel Edit
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+            <section class="panel" style="margin-top:25px;">
+
+                <div class="panel-title">
+                    My Registered Businesses
+                </div>
+
+                <div class="panel-body">
+
+                    <div id="businessList">
+                        Loading businesses...
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <footer class="page-footer">
+        ShopMate &middot; Supporting local businesses
+    </footer>
+
+    <script src="js/my-business.js"></script>
+    
+
+</body>
+</html>

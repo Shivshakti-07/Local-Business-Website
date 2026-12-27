@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Help & Support | ShopMate</title>
+
+    <!-- Common and Page-Specific CSS -->
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/support.css">
+</head>
+
+<body>
+
+    <!-- Top Navigation -->
+    <header class="support-navbar">
+
+        <a href="dashboard.html" class="brand">
+            <span class="brand-icon">S</span>
+
+            <span class="brand-text">
+                ShopMate
+                <small>Local Business Support App</small>
+            </span>
+        </a>
+
+        <nav class="top-navigation">
+            <a href="dashboard.html">Home</a>
+            <a href="my-business.html">My Business</a>
+            <a href="products.html">Products</a>
+            <a href="orders.html">Orders</a>
+            <a href="support.html" class="active">Support</a>
+        </nav>
+
+        <div class="user-chip">
+            <span class="avatar">U</span>
+
+            <span class="user-details">
+                Welcome back
+                <strong>User</strong>
+            </span>
+        </div>
+
+    </header>
+
+    <!-- Page Background -->
+    <main class="support-page">
+
+        <!-- Welcome Section -->
+        <section class="support-hero">
+
+            <div class="hero-content">
+                <span class="eyebrow">SHOPMATE HELP CENTER</span>
+
+                <h1>How can we help you?</h1>
+
+                <p>
+                    Find answers to your questions or contact our support team.
+                    We're here to help you manage your local business.
+                </p>
+
+                <a href="#contact-support" class="primary-button">
+                    Contact Support →
+                </a>
+            </div>
+
+            <div class="hero-illustration" aria-hidden="true">
+                <div class="illustration-circle">
+                    <span>🎧</span>
+                </div>
+
+                <div class="floating-card">
+                    <span class="status-dot"></span>
+                    Here to help
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Live Date and Time -->
+        <section class="time-card">
+
+            <div class="time-icon">◷</div>
+
+            <div>
+                <span class="time-label">YOUR LOCAL TIME</span>
+                <h2 id="live-time">Loading time...</h2>
+                <p id="live-date">Loading date...</p>
+            </div>
+
+            <div class="time-status">
+                <span class="status-dot"></span>
+                Your support center
+            </div>
+
+        </section>
+
+        <!-- Quick Help Cards -->
+        <section class="quick-help">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">QUICK ASSISTANCE</span>
+                    <h2>What do you need help with?</h2>
+                </div>
+            </div>
+
+            <div class="help-grid">
+
+                <a href="#faq" class="help-card">
+                    <div class="help-icon icon-blue">?</div>
+                    <h3>FAQs</h3>
+                    <p>Find answers to common questions.</p>
+                    <span class="card-link">Explore FAQs →</span>
+                </a>
+
+                <a href="my-business.html" class="help-card">
+                    <div class="help-icon icon-green">⌂</div>
+                    <h3>My Business</h3>
+                    <p>Get help managing your business details.</p>
+                    <span class="card-link">Manage business →</span>
+                </a>
+
+                <a href="products.html" class="help-card">
+                    <div class="help-icon icon-purple">▦</div>
+                    <h3>Products & Orders</h3>
+                    <p>Find your way around products and orders.</p>
+                    <span class="card-link">View products →</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- FAQ and Contact Form -->
+        <section class="support-columns">
+
+            <!-- FAQ -->
+            <div class="support-panel" id="faq">
+
+                <div class="panel-heading">
+                    <div>
+                        <span class="eyebrow">HELP ARTICLES</span>
+                        <h2>Frequently Asked Questions</h2>
+                    </div>
+
+                    <span class="faq-count">03 Articles</span>
+                </div>
+
+                <div class="faq-list">
+
+                    <details class="faq-item" open>
+                        <summary>How do I list my business?</summary>
+
+                        <p>
+                            Open the My Business page and enter your business
+                            name, address, contact information and other
+                            required details.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>How do I add new products?</summary>
+
+                        <p>
+                            Open Manage Products and fill in the product
+                            details, including its name, price and description.
+                            Save the form when you finish.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Is OTP verification available?</summary>
+
+                        <p>
+                            OTP verification requires backend implementation
+                            and integration with an SMS or email provider.
+                            Availability depends on your project's current
+                            implementation.
+                        </p>
+                    </details>
+
+                </div>
+
+                <a href="#contact-support" class="secondary-button">
+                    Still need help? Contact us →
+                </a>
+
+            </div>
+
+            <!-- Contact Form -->
+            <div class="support-panel" id="contact-support">
+
+                <div class="panel-heading">
+                    <div>
+                        <span class="eyebrow">WE'RE LISTENING</span>
+                        <h2>Send us a message</h2>
+                    </div>
+
+                    <div class="contact-icon">✉</div>
+                </div>
+
+                <p class="panel-description">
+                    Tell us about your issue and provide your contact details.
+                </p>
+
+                <form class="support-form" id="support-form">
+
+                    <div class="form-group">
+                        <label for="supportEmail">Email address</label>
+
+                        <input
+                            type="email"
+                            id="supportEmail"
+                            name="supportEmail"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="What do you need help with?"
+                            maxlength="100"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <div class="label-row">
+                            <label for="message">Your message</label>
+                            <span>Max 500 characters</span>
+                        </div>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            maxlength="500"
+                            placeholder="Describe your issue here..."
+                            required
+                        ></textarea>
+
+                        <div class="character-count">
+                            <span id="message-count">0</span>/500 characters
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-button">
+                        Send Support Request →
+                    </button>
+
+                    <p class="form-note">
+                        Your message will be validated before submission.
+                    </p>
+
+                    <p
+                        class="form-feedback"
+                        id="form-feedback"
+                        role="status"
+                        aria-live="polite"
+                    ></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- Bottom Support Banner -->
+        <section class="support-banner">
+
+            <div class="banner-icon">💬</div>
+
+            <div>
+                <h2>We're here to make things easier.</h2>
+                <p>
+                    Explore the help articles or send us your question.
+                </p>
+            </div>
+
+            <a href="#faq" class="banner-button">Browse Help</a>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="support-footer">
+        <p>
+            © <span id="current-year"></span> ShopMate.
+            Supporting local businesses.
+        </p>
+
+        <a href="dashboard.html">Back to Dashboard ↑</a>
+    </footer>
+
+    <!-- Page JavaScript -->
+    <script src="js/support.js"></script>
+
+</body>
+</html>

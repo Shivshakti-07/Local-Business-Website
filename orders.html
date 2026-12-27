@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Orders | ShopMate</title>
+
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/common.css">
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <link rel="stylesheet" href="css/orders.css">
+
+
+</head>
+
+
+<body class="orders-page"
+      data-required-role="BUSINESS_OWNER">
+
+
+    <!-- ======================================
+         HEADER
+    ======================================= -->
+
+    <header class="brandbar">
+
+        <a class="brand" href="dashboard.html">
+
+            ShopMate
+
+            <small>
+                Local Business Support App
+            </small>
+
+        </a>
+
+
+        <div class="user-chip">
+
+            <span id="welcomeUser">
+                Welcome, User
+            </span>
+
+
+            <span class="avatar" id="userAvatar">
+                U
+            </span>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ======================================
+         SUB NAVIGATION
+    ======================================= -->
+
+    <div class="subbar">
+
+        ShopMate Business Owner Portal
+
+    </div>
+
+
+
+    <!-- ======================================
+         APPLICATION LAYOUT
+    ======================================= -->
+
+    <div class="app-shell">
+
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar"
+               aria-label="Main navigation">
+
+
+            <a href="dashboard.html">
+                Home
+            </a>
+
+
+            <a href="account-summary.html">
+                Account Summary
+            </a>
+
+
+            <a href="my-business.html">
+                My Business
+            </a>
+
+
+            <a href="products.html">
+                Manage Products
+            </a>
+
+
+            <a href="orders.html" class="active">
+                Orders
+            </a>
+
+
+            <a href="reviews.html">
+                Reviews &amp; Feedback
+            </a>
+
+
+            <a href="notifications.html">
+                Notifications
+            </a>
+
+
+            <a href="support.html">
+                Help &amp; Support
+            </a>
+
+
+            <a href="settings.html">
+                Settings
+            </a>
+
+
+            <a href="javascript:void(0)"
+               onclick="logoutShopMate()">
+
+                Logout
+
+            </a>
+
+
+        </aside>
+
+
+
+        <!-- ======================================
+             MAIN CONTENT
+        ======================================= -->
+
+        <main class="content">
+
+
+            <!-- PAGE HEADING -->
+
+            <section class="orders-heading">
+
+
+                <div>
+
+                    <p class="orders-eyebrow">
+
+                        BUSINESS MANAGEMENT
+
+                    </p>
+
+
+                    <h1 class="page-title">
+
+                        Order Management
+
+                    </h1>
+
+
+                    <p class="orders-description">
+
+                        Manage customer orders and monitor their
+                        status from one place.
+
+                    </p>
+
+                </div>
+
+
+                <button
+
+                    type="button"
+
+                    class="orders-primary-btn"
+
+                    onclick="refreshOrders()"
+
+                >
+
+                    ↻ Refresh Orders
+
+                </button>
+
+
+            </section>
+
+
+
+            <!-- ======================================
+                 ORDER STATISTICS
+            ======================================= -->
+
+            <section class="orders-stats">
+
+
+                <!-- TOTAL ORDERS -->
+
+                <article class="order-stat-card">
+
+                    <span class="stat-label">
+
+                        Total Orders
+
+                    </span>
+
+
+                    <strong id="totalOrders">
+
+                        0
+
+                    </strong>
+
+
+                    <span class="stat-caption">
+
+                        All orders
+
+                    </span>
+
+                </article>
+
+
+
+                <!-- PENDING ORDERS -->
+
+                <article class="order-stat-card">
+
+                    <span class="stat-label">
+
+                        Pending Orders
+
+                    </span>
+
+
+                    <strong id="pendingOrders">
+
+                        0
+
+                    </strong>
+
+
+                    <span class="stat-caption">
+
+                        Awaiting acceptance
+
+                    </span>
+
+                </article>
+
+
+
+                <!-- PROCESSING ORDERS -->
+
+                <article class="order-stat-card">
+
+                    <span class="stat-label">
+
+                        Processing
+
+                    </span>
+
+
+                    <strong id="processingOrders">
+
+                        0
+
+                    </strong>
+
+
+                    <span class="stat-caption">
+
+                        Orders in progress
+
+                    </span>
+
+                </article>
+
+
+
+                <!-- COMPLETED ORDERS -->
+
+                <article class="order-stat-card">
+
+                    <span class="stat-label">
+
+                        Completed
+
+                    </span>
+
+
+                    <strong id="completedOrders">
+
+                        0
+
+                    </strong>
+
+
+                    <span class="stat-caption">
+
+                        Successfully delivered
+
+                    </span>
+
+                </article>
+
+
+            </section>
+
+
+
+            <!-- ======================================
+                 ALL ORDERS PANEL
+            ======================================= -->
+
+            <section class="panel orders-panel">
+
+
+                <!-- PANEL HEADER -->
+
+                <div class="orders-panel-heading">
+
+
+                    <div>
+
+                        <h2>
+
+                            All Orders
+
+                        </h2>
+
+
+                        <p>
+
+                            View and manage customer orders.
+
+                        </p>
+
+                    </div>
+
+
+                    <button
+
+                        type="button"
+
+                        class="orders-secondary-btn"
+
+                        onclick="refreshOrders()"
+
+                    >
+
+                        Refresh
+
+                    </button>
+
+
+                </div>
+
+
+
+                <!-- ======================================
+                     SEARCH AND FILTER
+                ======================================= -->
+
+                <div class="orders-toolbar">
+
+
+                    <!-- SEARCH -->
+
+                    <div class="orders-search">
+
+                        <span aria-hidden="true">
+
+                            ⌕
+
+                        </span>
+
+
+                        <input
+
+                            type="search"
+
+                            id="searchOrders"
+
+                            placeholder="Search customer, product or order ID..."
+
+                            aria-label="Search orders"
+
+                        >
+
+                    </div>
+
+
+
+                    <!-- STATUS FILTER -->
+
+                    <select
+
+                        id="statusFilter"
+
+                        aria-label="Filter orders by status"
+
+                    >
+
+                        <option value="">
+
+                            All Statuses
+
+                        </option>
+
+
+                        <option value="PENDING">
+
+                            Pending
+
+                        </option>
+
+
+                        <option value="ACCEPTED">
+
+                            Accepted
+
+                        </option>
+
+
+                        <option value="PROCESSING">
+
+                            Processing
+
+                        </option>
+
+
+                        <option value="SHIPPED">
+
+                            Shipped
+
+                        </option>
+
+
+                        <option value="DELIVERED">
+
+                            Delivered
+
+                        </option>
+
+
+                        <option value="CANCELLED">
+
+                            Cancelled
+
+                        </option>
+
+
+                        <option value="REJECTED">
+
+                            Rejected
+
+                        </option>
+
+
+                    </select>
+
+
+
+                    <!-- SORT -->
+
+                    <select
+
+                        id="sortOrders"
+
+                        aria-label="Sort orders"
+
+                    >
+
+                        <option value="">
+
+                            Sort Orders
+
+                        </option>
+
+
+                        <option value="newest">
+
+                            Newest First
+
+                        </option>
+
+
+                        <option value="oldest">
+
+                            Oldest First
+
+                        </option>
+
+
+                        <option value="highest">
+
+                            Highest Amount
+
+                        </option>
+
+
+                        <option value="lowest">
+
+                            Lowest Amount
+
+                        </option>
+
+
+                    </select>
+
+
+                </div>
+
+
+
+                <!-- ======================================
+                     ORDERS TABLE
+                ======================================= -->
+
+                <div class="table-wrap orders-table-wrap">
+
+
+                    <table id="orders-table">
+
+
+                        <thead>
+
+
+                            <tr>
+
+                                <th>
+                                    Order ID
+                                </th>
+
+
+                                <th>
+                                    Customer
+                                </th>
+
+
+                                <th>
+                                    Product
+                                </th>
+
+
+                                <th>
+                                    Order Date
+                                </th>
+
+
+                                <th>
+                                    Amount
+                                </th>
+
+
+                                <th>
+                                    Status
+                                </th>
+
+
+                                <th>
+                                    Update Status
+                                </th>
+
+                            </tr>
+
+
+                        </thead>
+
+
+
+                        <tbody id="ordersTableBody">
+
+
+                            <tr>
+
+                                <td colspan="7">
+
+                                    Loading orders...
+
+                                </td>
+
+                            </tr>
+
+
+                        </tbody>
+
+
+                    </table>
+
+
+                </div>
+
+
+
+                <!-- TABLE FOOTER -->
+
+                <div class="orders-table-footer">
+
+
+                    <span id="ordersCount">
+
+                        Loading orders...
+
+                    </span>
+
+
+                    <a href="#orders-table">
+
+                        Back to top ↑
+
+                    </a>
+
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- ======================================
+                 INFORMATION NOTICE
+            ======================================= -->
+
+            <section class="panel">
+
+                <h3>
+
+                    Order Management Information
+
+                </h3>
+
+
+                <p>
+
+                    You can accept, reject and update the
+                    status of customer orders.
+
+                </p>
+
+
+                <p>
+
+                    All order information is securely
+                    retrieved from the ShopMate backend
+                    using JWT authentication.
+
+                </p>
+
+
+            </section>
+
+
+        </main>
+
+
+    </div>
+
+
+
+    <!-- ======================================
+         FOOTER
+    ======================================= -->
+
+    <footer class="page-footer">
+
+        ShopMate · Supporting Local Businesses
+
+    </footer>
+
+
+
+    <!-- ======================================
+         JAVASCRIPT
+    ======================================= -->
+
+    <!-- JWT AUTHENTICATION -->
+
+    <script src="js/auth-guard.js"></script>
+
+
+    <!-- ORDERS MANAGEMENT -->
+
+    <script src="js/orders.js"></script>
+
+
+</body>
+
+</html>

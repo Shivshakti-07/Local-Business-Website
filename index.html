@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | ShopMate</title>
+
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body class="login-body">
+
+    <header class="login-header">
+        <h2>ShopMate</h2>
+        <p>Local Business Support App</p>
+    </header>
+
+    <main class="login-container">
+
+        <section class="login-card">
+
+            <h1>Login</h1>
+
+            <form id="loginForm">
+
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <!-- Password -->
+                <div class="form-group">
+                    <label for="password">Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+                </div>
+
+                <!-- Information -->
+                <p class="muted">
+                    Login using your registered email address and password.
+                </p>
+
+                <!-- Demo Notice -->
+                <div class="notice">
+                    Enter the same email and password that you used
+                    during ShopMate registration.
+                </div>
+
+                <!-- Login Button -->
+                <button class="submit" type="submit">
+                    Login
+                </button>
+
+            </form>
+
+            <!-- Registration Link -->
+            <p class="switch-text">
+                Don't have an account?
+                <a href="register.html">Register now</a>
+            </p>
+
+            <!-- Forgot Password -->
+            <p class="switch-text">
+                <a href="forgot-password.html">Forgot password?</a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="auth-footer">
+        ShopMate | Supporting Local Businesses
+    </footer>
+
+    <script type="module" src="js/login.js"></script>
+
+</body>
+
+</html>
